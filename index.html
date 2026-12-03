@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adesh Vadekar — Creative, Web &amp; Python Developer</title>
+  <meta name="description" content="Portfolio of Adesh Vadekar — software engineer, creative developer, web developer, Python developer and digital marketer." />
+  <meta name="theme-color" content="#050505" />
+  <meta property="og:title" content="Adesh Vadekar — Portfolio" />
+  <meta property="og:description" content="Software engineer & tech enthusiast building thoughtful digital products." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('av-theme');
+        if (t) document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <div class="header__inner container">
+      <a href="#home" class="brand" aria-label="Adesh Vadekar — home">
+        <svg class="brand__logo" viewBox="0 0 64 40" aria-hidden="true">
+          <path d="M3 37 L21 4 L33 26" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M12 26 H26" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
+          <path d="M33 4 L45 37 L61 4" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand__divider" aria-hidden="true"></span>
+        <span class="brand__name">Adesh Vadekar</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Primary">
+        <ul class="nav__list">
+          <li><a href="#home" class="nav__link is-active">Home</a></li>
+          <li><a href="#projects" class="nav__link">Projects</a></li>
+          <li><a href="#skills" class="nav__link">Skills</a></li>
+          <li><a href="#certificates" class="nav__link">Certificates</a></li>
+          <li><a href="#about" class="nav__link">About</a></li>
+          <li><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a href="portfolio.zip" download="portfolio.zip" class="icon-btn icon-btn--plain" aria-label="Download portfolio files as ZIP" title="Download ZIP">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+        </a>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle light and dark theme">
+          <span class="theme-toggle__knob">
+            <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1Z" fill="currentColor"/></svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg>
+          </span>
+        </button>
+        <a href="https://github.com/" target="_blank" rel="noopener" class="icon-btn icon-btn--plain" aria-label="GitHub profile">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5A11.5 11.5 0 0 0 8.36 22.9c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.82 1.19 3.08 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+        </a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="orb orb--left"></div>
+        <div class="orb orb--right"></div>
+        <div class="glass glass--tall"></div>
+        <div class="glass glass--short"></div>
+        <div class="glass-line glass-line--1"></div>
+        <div class="glass-line glass-line--2"></div>
+        <div class="ring"></div>
+        <svg class="sparkle" viewBox="0 0 40 40"><path d="M20 0 C21 14 26 19 40 20 C26 21 21 26 20 40 C19 26 14 21 0 20 C14 19 19 14 20 0Z" fill="currentColor"/></svg>
+      </div>
+
+      <div class="hero__inner container">
+        <div class="hero__content">
+          <p class="eyebrow reveal"><span class="eyebrow__dot"></span>Software Engineer &amp; Tech Enthusiast</p>
+
+          <h1 class="hero__title reveal">
+            <span class="hero__hi">Hi, I’m Adesh.</span>
+            <span class="hero__iam">I am a</span>
+          </h1>
+
+          <!-- Flip notebook -->
+          <div class="flipbook reveal" id="flipbook" aria-live="polite">
+            <div class="flipbook__rings" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <div class="flipbook__stack" aria-hidden="true"></div>
+            <div class="flipbook__page" id="flipPage">
+              <span class="flipbook__text" id="flipText">Creative Developer</span>
+              <span class="flipbook__tag" id="flipTag" aria-hidden="true">&lt;/&gt;</span>
+            </div>
+            <div class="flipbook__flap" id="flipFlap" aria-hidden="true">
+              <span class="flipbook__text"></span>
+            </div>
+          </div>
+
+          <div class="flipbook__dots" id="flipDots" role="tablist" aria-label="Role indicators"></div>
+
+          <div class="role-tabs reveal" id="roleTabs" role="tablist" aria-label="Choose a role">
+            <button class="role-tab is-active" role="tab" aria-selected="true" data-index="0" type="button">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0 0 20c.9 0 1.6-.7 1.6-1.6 0-.4-.2-.8-.4-1.1-.3-.3-.4-.7-.4-1.1 0-.9.7-1.6 1.6-1.6h1.9A5.6 5.6 0 0 0 22 11 10 10 0 0 0 12 2ZM6.5 12A1.5 1.5 0 1 1 8 10.5 1.5 1.5 0 0 1 6.5 12Zm3-4A1.5 1.5 0 1 1 11 6.5 1.5 1.5 0 0 1 9.5 8Zm5 0A1.5 1.5 0 1 1 16 6.5 1.5 1.5 0 0 1 14.5 8Zm3 4a1.5 1.5 0 1 1 1.5-1.5 1.5 1.5 0 0 1-1.5 1.5Z"/></svg>
+              <span>Creative Developer</span>
+            </button>
+            <button class="role-tab" role="tab" aria-selected="false" data-index="1" type="button">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.6 3.9 5.8 3.9 9.5s-1.3 6.9-3.9 9.5M12 2.5C9.4 5.1 8.1 8.3 8.1 12s1.3 6.9 3.9 9.5"/></g></svg>
+              <span>Web Developer</span>
+            </button>
+            <button class="role-tab" role="tab" aria-selected="false" data-index="2" type="button">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="py-logo"><path fill="#3b77a8" d="M11.9 1.5c-5.3 0-5 2.3-5 2.3v2.4h5.1v.7H4.9S1.5 6.5 1.5 11.9s3 5.2 3 5.2h1.8v-2.5s-.1-3 2.9-3h5.1s2.8 0 2.8-2.8V4.3s.4-2.8-5.2-2.8Zm-2.8 1.6a.9.9 0 1 1 0 1.9.9.9 0 0 1 0-1.9Z"/><path fill="#f7c936" d="M12.1 22.5c5.3 0 5-2.3 5-2.3v-2.4h-5.1v-.7h7.1s3.4.4 3.4-5-3-5.2-3-5.2h-1.8v2.5s.1 3-2.9 3H9.7s-2.8 0-2.8 2.8v4.5s-.4 2.8 5.2 2.8Zm2.8-1.6a.9.9 0 1 1 0-1.9.9.9 0 0 1 0 1.9Z"/></svg>
+              <span>Python Developer</span>
+            </button>
+            <button class="role-tab" role="tab" aria-selected="false" data-index="3" type="button">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="currentColor"><rect x="3" y="15" width="3" height="6" rx=".6"/><rect x="8.5" y="12" width="3" height="9" rx=".6"/><rect x="14" y="13.5" width="3" height="7.5" rx=".6"/><rect x="19.5" y="9" width="2.5" height="12" rx=".6"/></g><path d="M3 11.5 9 6l4.5 3.5L21 3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 3h4v4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Digital Marketer</span>
+            </button>
+          </div>
+
+          <div class="hero__cta reveal">
+            <a href="#projects" class="btn btn--outline">
+              Explore My Work
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <span class="hero__cta-divider" aria-hidden="true"></span>
+            <a href="portfolio.zip" download="portfolio.zip" class="btn btn--outline">
+              Download ZIP
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+            </a>
+            <span class="hero__cta-divider" aria-hidden="true"></span>
+            <a href="#contact" class="btn btn--ghost">
+              Let’s Connect
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero__side" aria-hidden="true">
+          <ul class="motto">
+            <li>Build</li>
+            <li>Innovate</li>
+            <li>Explore</li>
+          </ul>
+          <span class="motto__line"></span>
+        </aside>
+      </div>
+
+      <div class="hero__footer container">
+        <a href="#projects" class="scroll-hint">
+          <span class="mouse"><span class="mouse__wheel"></span></span>
+          <span>Scroll to explore</span>
+        </a>
+        <span class="hero__footer-line" aria-hidden="true"></span>
+        <ul class="socials" aria-label="Social links">
+          <li><a class="icon-btn" href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5A11.5 11.5 0 0 0 8.36 22.9c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.82 1.19 3.08 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg></a></li>
+          <li><a class="icon-btn" href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M5.3 8.4H2.2V21h3.1V8.4ZM3.7 3a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6ZM21.8 13.6c0-3.4-.7-5.5-4.5-5.5-1.8 0-3 .7-3.5 1.6V8.4h-3V21h3.1v-6.2c0-1.6.3-3.2 2.3-3.2s2 1.9 2 3.3V21h3.1v-7.4Z"/></svg></a></li>
+          <li><a class="icon-btn" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></svg></a></li>
+          <li><a class="icon-btn" href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1c.4-1.2.4-3.8.4-3.8s0-2.6-.4-3.8ZM10 15.1V8.9l5.2 3.1-5.2 3.1Z"/></svg></a></li>
+          <li><a class="icon-btn" href="https://x.com/" target="_blank" rel="noopener" aria-label="X (Twitter)"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M17.8 2.5h3.3l-7.2 8.2 8.5 10.8h-6.6l-5.2-6.7-5.9 6.7H1.4l7.7-8.8L1 2.5h6.8l4.7 6.1 5.3-6.1Zm-1.2 17h1.8L7.5 4.4H5.6l11 15.1Z"/></svg></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__kicker">01 — Selected Work</p>
+          <h2 class="section__title">Projects I’m proud of</h2>
+          <p class="section__lead">A mix of products, experiments and campaigns — each one built to solve a real problem with clean code and thoughtful design.</p>
+        </header>
+
+        <div class="filters reveal" id="projectFilters" role="tablist" aria-label="Filter projects">
+          <button class="filter is-active" data-filter="all" type="button">All</button>
+          <button class="filter" data-filter="web" type="button">Web</button>
+          <button class="filter" data-filter="python" type="button">Python</button>
+          <button class="filter" data-filter="creative" type="button">Creative</button>
+          <button class="filter" data-filter="marketing" type="button">Marketing</button>
+        </div>
+
+        <div class="projects" id="projectGrid">
+          <article class="project tilt reveal" data-cat="web">
+            <div class="project__visual project__visual--a"><span class="project__glyph">{ }</span></div>
+            <div class="project__body">
+              <div class="project__meta"><span>Web App</span><span>2026</span></div>
+              <h3 class="project__title">Pulse Dashboard</h3>
+              <p class="project__desc">A real-time analytics dashboard with live charts, role-based views and a buttery-smooth responsive layout.</p>
+              <ul class="chips"><li>React</li><li>TypeScript</li><li>Chart.js</li></ul>
+              <div class="project__links">
+                <a href="https://github.com/" target="_blank" rel="noopener">Code ↗</a>
+                <a href="#" >Live demo ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project tilt reveal" data-cat="python">
+            <div class="project__visual project__visual--b"><span class="project__glyph">&gt;_</span></div>
+            <div class="project__body">
+              <div class="project__meta"><span>Automation</span><span>2026</span></div>
+              <h3 class="project__title">AutoReport.py</h3>
+              <p class="project__desc">A Python pipeline that scrapes, cleans and summarises weekly data into polished PDF reports — saving hours every week.</p>
+              <ul class="chips"><li>Python</li><li>Pandas</li><li>FastAPI</li></ul>
+              <div class="project__links">
+                <a href="https://github.com/" target="_blank" rel="noopener">Code ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project tilt reveal" data-cat="creative">
+            <div class="project__visual project__visual--c"><span class="project__glyph">✦</span></div>
+            <div class="project__body">
+              <div class="project__meta"><span>Creative Coding</span><span>2025</span></div>
+              <h3 class="project__title">Noir Particles</h3>
+              <p class="project__desc">An interactive generative-art canvas where thousands of particles respond to your cursor, sound and scroll.</p>
+              <ul class="chips"><li>Three.js</li><li>GLSL</li><li>WebAudio</li></ul>
+              <div class="project__links">
+                <a href="https://github.com/" target="_blank" rel="noopener">Code ↗</a>
+                <a href="#">Live demo ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project tilt reveal" data-cat="marketing">
+            <div class="project__visual project__visual--d"><span class="project__glyph">↗</span></div>
+            <div class="project__body">
+              <div class="project__meta"><span>Growth Campaign</span><span>2025</span></div>
+              <h3 class="project__title">LaunchLoop</h3>
+              <p class="project__desc">A full-funnel launch campaign — SEO, paid social and email automation — that grew sign-ups by 3.4× in eight weeks.</p>
+              <ul class="chips"><li>SEO</li><li>Meta Ads</li><li>Analytics</li></ul>
+              <div class="project__links">
+                <a href="#">Case study ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project tilt reveal" data-cat="web">
+            <div class="project__visual project__visual--e"><span class="project__glyph">&lt;/&gt;</span></div>
+            <div class="project__body">
+              <div class="project__meta"><span>E-commerce</span><span>2025</span></div>
+              <h3 class="project__title">Mono Store</h3>
+              <p class="project__desc">A minimal storefront with instant search, cart animations and a lightning-fast checkout flow.</p>
+              <ul class="chips"><li>Next.js</li><li>Stripe</li><li>Tailwind</li></ul>
+              <div class="project__links">
+                <a href="https://github.com/" target="_blank" rel="noopener">Code ↗</a>
+                <a href="#">Live demo ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project tilt reveal" data-cat="python">
+            <div class="project__visual project__visual--f"><span class="project__glyph">ƒ(x)</span></div>
+            <div class="project__body">
+              <div class="project__meta"><span>Machine Learning</span><span>2024</span></div>
+              <h3 class="project__title">SentiScope</h3>
+              <p class="project__desc">A sentiment-analysis tool that classifies product reviews and surfaces trends through a simple web interface.</p>
+              <ul class="chips"><li>Python</li><li>scikit-learn</li><li>Flask</li></ul>
+              <div class="project__links">
+                <a href="https://github.com/" target="_blank" rel="noopener">Code ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section section--alt" id="skills">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__kicker">02 — Toolkit</p>
+          <h2 class="section__title">Skills &amp; technologies</h2>
+          <p class="section__lead">The languages, frameworks and tools I reach for every day to design, build and grow digital products.</p>
+        </header>
+
+        <div class="skills">
+          <div class="skill-card reveal">
+            <div class="skill-card__icon">🐍</div>
+            <h3>Python Development</h3>
+            <p>Automation, APIs, data processing and machine learning.</p>
+            <div class="bars">
+              <div class="bar" data-level="92"><span>Python</span><div class="bar__track"><i></i></div></div>
+              <div class="bar" data-level="80"><span>Django / Flask</span><div class="bar__track"><i></i></div></div>
+              <div class="bar" data-level="75"><span>Pandas &amp; NumPy</span><div class="bar__track"><i></i></div></div>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-card__icon">🌐</div>
+            <h3>Web Development</h3>
+            <p>Fast, accessible and responsive websites and web apps.</p>
+            <div class="bars">
+              <div class="bar" data-level="94"><span>HTML &amp; CSS</span><div class="bar__track"><i></i></div></div>
+              <div class="bar" data-level="88"><span>JavaScript</span><div class="bar__track"><i></i></div></div>
+              <div class="bar" data-level="82"><span>React</span><div class="bar__track"><i></i></div></div>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-card__icon">🎨</div>
+            <h3>Creative Development</h3>
+            <p>Motion, interaction design and generative visuals.</p>
+            <div class="bars">
+              <div class="bar" data-level="85"><span>UI / UX Design</span><div class="bar__track"><i></i></div></div>
+              <div class="bar" data-level="78"><span>Animation (GSAP)</span><div class="bar__track"><i></i></div></div>
+              <div class="bar" data-level="70"><span>Three.js</span><div class="bar__track"><i></i></div></div>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-card__icon">📈</div>
+            <h3>Digital Marketing</h3>
+            <p>Strategy, SEO and data-driven campaigns that convert.</p>
+            <div class="bars">
+              <div class="bar" data-level="86"><span>SEO</span><div class="bar__track"><i></i></div></div>
+              <div class="bar" data-level="80"><span>Social Media Ads</span><div class="bar__track"><i></i></div></div>
+              <div class="bar" data-level="76"><span>Analytics</span><div class="bar__track"><i></i></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="marquee reveal" aria-label="Tools">
+          <div class="marquee__track">
+            <span>Python</span><span>JavaScript</span><span>TypeScript</span><span>React</span><span>Node.js</span><span>Django</span><span>Flask</span><span>Git</span><span>Figma</span><span>SQL</span><span>Google Analytics</span><span>Netlify</span>
+            <span aria-hidden="true">Python</span><span aria-hidden="true">JavaScript</span><span aria-hidden="true">TypeScript</span><span aria-hidden="true">React</span><span aria-hidden="true">Node.js</span><span aria-hidden="true">Django</span><span aria-hidden="true">Flask</span><span aria-hidden="true">Git</span><span aria-hidden="true">Figma</span><span aria-hidden="true">SQL</span><span aria-hidden="true">Google Analytics</span><span aria-hidden="true">Netlify</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CERTIFICATES ============ -->
+    <section class="section" id="certificates">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__kicker">03 — Credentials</p>
+          <h2 class="section__title">Certificates</h2>
+          <p class="section__lead">Continuous learning keeps the craft sharp. Here are a few milestones along the way.</p>
+        </header>
+
+        <div class="certs">
+          <article class="cert reveal">
+            <div class="cert__top"><span class="cert__issuer">Google</span><span class="cert__year">2026</span></div>
+            <h3>Digital Marketing &amp; E-commerce</h3>
+            <p>Foundations of SEO, SEM, email marketing and conversion optimisation.</p>
+            <a href="#" class="cert__link">View credential ↗</a>
+          </article>
+          <article class="cert reveal">
+            <div class="cert__top"><span class="cert__issuer">Python Institute</span><span class="cert__year">2025</span></div>
+            <h3>PCAP — Certified Associate in Python</h3>
+            <p>Object-oriented Python, modules, exceptions and the standard library.</p>
+            <a href="#" class="cert__link">View credential ↗</a>
+          </article>
+          <article class="cert reveal">
+            <div class="cert__top"><span class="cert__issuer">Meta</span><span class="cert__year">2025</span></div>
+            <h3>Front-End Developer Professional</h3>
+            <p>Modern HTML, CSS, JavaScript, React and responsive UI principles.</p>
+            <a href="#" class="cert__link">View credential ↗</a>
+          </article>
+          <article class="cert reveal">
+            <div class="cert__top"><span class="cert__issuer">freeCodeCamp</span><span class="cert__year">2024</span></div>
+            <h3>Responsive Web Design</h3>
+            <p>Accessible layouts with Flexbox, Grid and mobile-first design.</p>
+            <a href="#" class="cert__link">View credential ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section section--alt" id="about">
+      <div class="container about">
+        <div class="about__portrait reveal">
+          <div class="portrait">
+            <span class="portrait__initials">AV</span>
+            <span class="portrait__ring"></span>
+          </div>
+          <div class="about__badge"><span class="pulse-dot"></span> Open to opportunities</div>
+        </div>
+
+        <div class="about__content">
+          <header class="section__head section__head--left reveal">
+            <p class="section__kicker">04 — About me</p>
+            <h2 class="section__title">Engineer by training, creator by nature.</h2>
+          </header>
+          <p class="about__text reveal">I’m Adesh Vadekar, a software engineer who loves the space where code meets creativity. I build fast, accessible websites, write Python that automates the boring stuff, and craft digital campaigns that actually reach people.</p>
+          <p class="about__text reveal">Whether it’s a pixel-perfect interface, a data pipeline or a growth strategy, I care about the details — clean architecture, smooth interactions and measurable results.</p>
+
+          <div class="stats reveal">
+            <div class="stat"><strong data-count="25">0</strong><span>Projects shipped</span></div>
+            <div class="stat"><strong data-count="3">0</strong><span>Years of experience</span></div>
+            <div class="stat"><strong data-count="12">0</strong><span>Certifications</span></div>
+          </div>
+
+          <a href="#contact" class="btn btn--solid reveal">Work with me
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <div class="container contact">
+        <div class="contact__intro">
+          <header class="section__head section__head--left reveal">
+            <p class="section__kicker">05 — Contact</p>
+            <h2 class="section__title">Let’s build something great together.</h2>
+            <p class="section__lead">Have a project, a role or just an idea? Drop a message and I’ll get back to you within a day or two.</p>
+          </header>
+          <ul class="contact__list reveal">
+            <li><span>Email</span><a href="mailto:hello@adeshvadekar.dev" id="contactEmail">hello@adeshvadekar.dev</a></li>
+            <li><span>Location</span><p>India · Remote friendly</p></li>
+            <li><span>Availability</span><p>Freelance &amp; full-time</p></li>
+          </ul>
+        </div>
+
+        <form class="form reveal" id="contactForm" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="contact" />
+          <p class="visually-hidden"><label>Don’t fill this out: <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
+          <div class="form__row">
+            <label class="field">
+              <input type="text" name="name" required placeholder=" " autocomplete="name" />
+              <span>Your name</span>
+            </label>
+            <label class="field">
+              <input type="email" name="email" required placeholder=" " autocomplete="email" />
+              <span>Email address</span>
+            </label>
+          </div>
+          <label class="field">
+            <input type="text" name="subject" placeholder=" " />
+            <span>Subject</span>
+          </label>
+          <label class="field">
+            <textarea name="message" rows="5" required placeholder=" "></textarea>
+            <span>Your message</span>
+          </label>
+          <button class="btn btn--solid btn--block" type="submit">
+            <span class="btn__label">Send message</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12 20 4l-4 16-4-7-8-1Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          </button>
+          <p class="form__status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year">2026</span> Adesh Vadekar. Crafted with care.</p>
+      <div class="footer__links">
+        <a href="portfolio.zip" download="portfolio.zip" class="footer__link">Download ZIP</a>
+        <span aria-hidden="true">·</span>
+        <a href="#home" class="footer__top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
